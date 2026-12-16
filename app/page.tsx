@@ -141,7 +141,7 @@ export default function AcademicHub() {
             </div>
 
             <div className="p-4 rounded-xl bg-slate-900/30 border border-slate-800/80 space-y-1">
-              <div className="text-xs font-mono text-pink-400">2016 – 2020 • France</div>
+              <div className="text-xs font-mono text-pink-400">France</div>
               <h4 className="text-sm font-bold text-slate-200">Emlyon Business School</h4>
               <p className="text-xs text-slate-300">MSc in Management – Grande École (GPA: B+ / UK 2:1)</p>
               <p className="text-[11px] text-slate-500 pt-1">

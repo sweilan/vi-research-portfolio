@@ -30,7 +30,7 @@ export default function AcademicHub() {
             Quantitative Marketing • Human-AI Interaction • Computational Social Science
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-            Hi, I&apos;m <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-pink-400">Weilan Shi</span>.
+            Hi, I&apos;m <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-pink-400">Weilan SHI</span>.
           </h1>
           <p className="text-slate-400 leading-relaxed max-w-2xl text-base sm:text-lg">
             Ph.D. Applicant holding an MSc in Social Research Methods and Statistics from <span className="text-slate-200 font-medium">The University of Manchester</span> and a Grande École in Management from <span className="text-slate-200 font-medium">Emlyon Business School</span>. My research bridges econometric causal inference, Bayesian modelling, and consumer psychology to uncover trust dynamics and decision-making in digital and AI-mediated markets.

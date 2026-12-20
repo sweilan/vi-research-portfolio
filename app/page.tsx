@@ -117,7 +117,7 @@ export default function AcademicHub() {
                 Consumer Psychology, Persuasion, and Decision Journeys in Digital Markets
               </h4>
               <p className="text-xs text-slate-400">
-                Supervised by Prof. Rajesh Bhargave (Imperial College London)
+               
               </p>
             </div>
           </div>

@@ -153,7 +153,7 @@ export default function AcademicHub() {
 
         {/* 底部信息与外链 */}
         <footer className="border-t border-slate-800/80 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 font-mono gap-4">
-          <span>© 2026 Weilan Shi • Manchester, UK</span>
+          <span>© 2026 Weilan SHI • Manchester, UK</span>
           <div className="flex gap-4">
             <a href="mailto:weilan.shi@postgrad.manchester.ac.uk" className="hover:text-cyan-400 transition-colors">
               weilan.shi@postgrad.manchester.ac.uk

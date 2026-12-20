@@ -33,7 +33,7 @@ export default function AcademicHub() {
             Hi, I&apos;m <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-pink-400">Weilan Shi</span>.
           </h1>
           <p className="text-slate-400 leading-relaxed max-w-2xl text-base sm:text-lg">
-            Ph.D. Applicant holding an MSc in Social Research Methods and Statistics from <span className="text-slate-200 font-medium">The University of Manchester</span> and an MSc in Management from <span className="text-slate-200 font-medium">Emlyon Business School</span>. My research bridges econometric causal inference, Bayesian modelling, and consumer psychology to uncover trust dynamics and decision-making in digital and AI-mediated markets.
+            Ph.D. Applicant holding an MSc in Social Research Methods and Statistics from <span className="text-slate-200 font-medium">The University of Manchester</span> and a Grande Ecole in Management from <span className="text-slate-200 font-medium">Emlyon Business School</span>. My research bridges econometric causal inference, Bayesian modelling, and consumer psychology to uncover trust dynamics and decision-making in digital and AI-mediated markets.
           </p>
           <div className="flex flex-wrap gap-3 pt-2 font-mono text-xs text-slate-300">
             <span className="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">R / Bayesian MCMC</span>
